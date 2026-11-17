@@ -1,7 +1,7 @@
 name: Build
 
 # Daily: follows Arch's packaging and builds the package when its version is new. The signed
-# [mabos] repository (mabasterYT/mabos-packages) picks it up from the "package" release.
+# [mabos] repository (mabasterYT/mabos-packages-arch) picks it up from the "package" release.
 on:
   push:
     branches: [main]

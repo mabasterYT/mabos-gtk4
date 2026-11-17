@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Follows Arch's packaging and builds the package when its version is not in this repository's
-# "package" release yet, then puts it there. Unsigned: mabasterYT/mabos-packages signs it with
+# "package" release yet, then puts it there. Unsigned: mabasterYT/mabos-packages-arch signs it with
 # MabOS's key and adds it to the [mabos] pacman repository. Runs as root in an archlinux:base-devel
 # container (the GitHub workflow); needs GH_TOKEN. FORCE=1 builds even when the version is there.
 set -euo pipefail
@@ -40,7 +40,7 @@ package="$pkgname-$pkgver-$pkgrel-x86_64.pkg.tar.zst"
 
 if ! gh release view "$release" >/dev/null 2>&1; then
     gh release create "$release" --title "$pkgname package" \
-        --notes "The newest build, unsigned. Install it from the signed [mabos] repository instead: see mabasterYT/mabos-packages."
+        --notes "The newest build, unsigned. Install it from the signed [mabos] repository instead: see mabasterYT/mabos-packages-arch."
 fi
 published=$(gh release view "$release" --json assets --jq '.assets[].name')
 if grep -qxF "$package" <<<"$published" && [ "${FORCE:-0}" != 1 ]; then

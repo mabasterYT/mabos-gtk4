@@ -4,7 +4,7 @@ Arch Linux's `gtk4` with one change: open GTK 4 windows read `~/.config/gtk-4.0/
 it changes, so switching a theme recolors the apps that are already open instead of only the ones
 started afterwards. Plain GTK 4 reads that file once, when an app starts. Part of
 [MabOS](https://github.com/mabasterYT); install it from MabOS's signed pacman repository
-**[mabasterYT/mabos-packages](https://github.com/mabasterYT/mabos-packages)**.
+**[mabasterYT/mabos-packages-arch](https://github.com/mabasterYT/mabos-packages-arch)**.
 
 ## The change
 
@@ -27,7 +27,7 @@ here is MabOS's own.
 packaging (`package.conf` names Arch's package and the files of its packaging used here), so new
 releases and dependency changes follow Arch and are committed back; `scripts/build.sh` builds the
 package when its version is new and puts it, unsigned, in the `package` release.
-[mabos-packages](https://github.com/mabasterYT/mabos-packages) then signs it with MabOS's key and
+[mabos-packages-arch](https://github.com/mabasterYT/mabos-packages-arch) then signs it with MabOS's key and
 adds it to `[mabos]`. If the patch stops applying to a new GTK, the build fails and `[mabos]` keeps
 the last good version.
 
