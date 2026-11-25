@@ -6,9 +6,9 @@
 # and gtk-update-icon-cache stays Arch's. `pacman -S gtk4` goes back to Arch's.
 
 pkgname=mabos-gtk4
-_arch_tag=1-4.24.1-1 # Arch's packaging this one follows (epoch-pkgver-pkgrel)
+_arch_tag=1-4.24.2-1 # Arch's packaging this one follows (epoch-pkgver-pkgrel)
 _arch_epoch=1
-pkgver=4.24.1
+pkgver=4.24.2
 pkgrel=1
 pkgdesc="GObject-based multi-platform GUI toolkit (MabOS: the user's gtk.css reloads live)"
 url="https://github.com/mabasterYT/mabos-gtk4"
@@ -85,7 +85,7 @@ source=(
   gtk4-querymodules.{hook,script}
   mabos-user-css-live-reload.patch
 )
-b2sums=('824667f399ee085521f149f5ed2bffeb52a72034dc59f25fc88beeefb567a37e70f30ec911e39a9b5b29ca8961795555c46d50a3b1d4e8dd5d9dd0b2e021ef5b'
+b2sums=('68ce0b331bdd0e4b9508dac785322a7919683ddfa22741800e401f0f5cc24d1e7ef9e1beab6b01245bae6d3a86a1eed4d6ebd9b08848da392d38e711f742df3a'
         'dd589bd1ad2b13f0e06f6899776a083f20a1aac24d4308d666ffd0d1cff38457b8257b8366f92e767b4233b3d86b6b54fa50339faf84c4801a824986366dce30'
         '4b90eb8d582509b09aab401313d4399cc139ad21b5dd7d45d79860d0764c7494c60714e0794e09823e51d1894ac032a994f27d79d1499abf24ee6f59bdb0c243'
         'e534a40073398e107d8ea1562b39ee7e589afc36daebceb1e8163f15cc9476a33119cff97688a930818d8eeebe324674b981c3fc14ce8e6e2d26fa3eb600ae18')
