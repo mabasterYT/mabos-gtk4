@@ -1,6 +1,0 @@
-# makepkg's downloads, build folders and packages
-/gtk/
-/src/
-/pkg/
-*.pkg.tar.*
-*.log
